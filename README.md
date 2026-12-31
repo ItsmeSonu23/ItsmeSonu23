@@ -6,7 +6,7 @@
   <a href="https://linkedin.com/in/sonu23"><img src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin" /></a>
   <a href="mailto:sonumish3180@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail" /></a>
   <a href="https://github.com/ItsmeSonu23"><img src="https://img.shields.io/badge/GitHub-Follow-black?logo=github" /></a>
-  <a href="https://yourwebsite.com"><img src="https://img.shields.io/badge/Portfolio-Visit-orange?logo=firefox" /></a>
+  <a href="https://sonu-portfolio-hxnd.onrender.com"/><img src="https://img.shields.io/badge/Portfolio-Visit-orange?logo=firefox" /></a>
   <a href="https://leetcode.com/Sonu23/"><img src="https://img.shields.io/badge/LeetCode-Profile-orange?logo=leetcode" /></a>
 </p>
 
